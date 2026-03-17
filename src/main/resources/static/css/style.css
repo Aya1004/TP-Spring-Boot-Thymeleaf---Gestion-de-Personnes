@@ -1,0 +1,14 @@
+ @charset"ISO-8859-1";
+
+ h1 {
+     color: #6c2cdb;
+     }
+ h2 {
+       color: #d121e8;
+       }
+ table{
+       border-collapse:collapse;
+       }
+ tableth, tabletd{
+        padding:5px;
+        }
